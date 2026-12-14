@@ -5,3 +5,5 @@ Handwritten digit recongnition using CNN and Tensorflow
 
 
 # Handwritten digit, math functions recognition using CNN and Tensowflow
+*Проект по распознанию математических функций, интегралов и в целом математических операций с использованием нейронных сетей и библиотеки TensorFlow / Keras.*
+*Цель работы заключается в знакомстве с простейшими нейронными сетями, в знакомстве с библиотеками для машинного обучения* 
